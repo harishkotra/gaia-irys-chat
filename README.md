@@ -3,6 +3,18 @@
 
 A decentralized application that enables users to interact with locally hosted AI models via Gaia nodes and permanently store conversation histories on the Irys network.
 
+
+
+https://github.com/user-attachments/assets/34d09621-4892-4d93-99e7-7c360251ff90
+
+![Screenshot - 1](https://github.com/user-attachments/assets/8227e4ed-1a14-4d66-94c4-460f15796b7f)
+![Screenshot - 2](https://github.com/user-attachments/assets/4c9c7828-a3bd-4588-b0f0-153e07bafd6f)
+![Screenshot - 3](https://github.com/user-attachments/assets/61b7ade7-a91c-45d6-99ca-4ea47eab29c6)
+![Screenshot - 4](https://github.com/user-attachments/assets/2e56b4de-a655-429b-9e50-de7193d80bd4)
+<img width="1113" height="1222" alt="uploading" src="https://github.com/user-attachments/assets/2b98f2ee-3937-4e06-bd25-9749dddaadc0" />
+![Screenshot - 5](https://github.com/user-attachments/assets/fea73bf6-a93a-4483-aa23-d1d2ad457803)
+
+
 ## Overview
 
 This application demonstrates how developers can build powerful decentralized AI applications by combining:
