@@ -9,6 +9,8 @@
     "client": "serve public",
     "build": "echo 'No build step required for this project'"
   },
+  "author": "Harish Kotra",
+  "license": "MIT",
   "dependencies": {
     "@irys/sdk": "^0.2.11",
     "@irys/upload": "^0.0.15",

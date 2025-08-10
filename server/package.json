@@ -1,5 +1,5 @@
 {
-  "name": "ai-prompt-storage-server",
+  "name": "gaia-irys-chat-server",
   "version": "1.0.0",
   "description": "Server for AI prompt storage with Irys",
   "main": "index.js",
